@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="5" y="5" width="54" height="54" rx="2" fill="#171511" />
+  <rect x="9" y="9" width="46" height="46" fill="#d33f26" stroke="#fbf7ec" stroke-width="3" />
+  <text x="32" y="46" text-anchor="middle" font-family="KaiTi, STKaiti, Songti SC, SimSun, serif" font-size="36" font-weight="700" fill="#fbf7ec">四</text>
+</svg>
